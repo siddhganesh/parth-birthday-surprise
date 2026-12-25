@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, Parth Bhava 🦋</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&family=Great+Vibes&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="birthday.css?v=11" />
+    <link rel="stylesheet" href="style.css?v=15" />
+  </head>
+  <body>
+    <!-- Discreet floating utility pills -->
+    <div class="site-utils" aria-label="Birthday site controls">
+      <button
+        type="button"
+        class="util-pill"
+        id="btn-motion-toggle"
+        title="Pause or resume ambient animations"
+      >
+        <span class="util-dot" aria-hidden="true"></span>
+        <span class="util-label">Pause motion</span>
+      </button>
+      <button
+        type="button"
+        class="util-pill"
+        id="btn-customize"
+        aria-haspopup="dialog"
+        aria-controls="customize-dialog"
+      >
+        <span aria-hidden="true">✎</span>
+        <span>Customize</span>
+      </button>
+    </div>
+
+    <!-- Subtle chapter dot navigation -->
+    <nav class="chapter-dots" aria-label="Birthday chapters">
+      <a href="#scene-opening" class="ch-dot is-current" aria-label="Opening card" data-chapter="scene-opening"></a>
+      <a href="#scene-meadow" class="ch-dot" aria-label="Birthday poem and film strip" data-chapter="scene-meadow"></a>
+      <a href="#scene-bloom" class="ch-dot" aria-label="Good vibes and memories" data-chapter="scene-bloom"></a>
+      <a href="#scene-book" class="ch-dot" aria-label="Memory scrapbook book" data-chapter="scene-book"></a>
+      <a href="#scene-swag" class="ch-dot" aria-label="Parth swag cards" data-chapter="scene-swag"></a>
+      <a href="#scene-cake" class="ch-dot" aria-label="Birthday cake wish" data-chapter="scene-cake"></a>
+      <a href="#scene-editorial" class="ch-dot" aria-label="Best friend feature" data-chapter="scene-editorial"></a>
+      <a href="#scene-babe" class="ch-dot" aria-label="Happy Birthday Parth" data-chapter="scene-babe"></a>
+      <a href="#fireworks-section" class="ch-dot" aria-label="Fireworks finale" data-chapter="fireworks-section"></a>
+    </nav>
+
+    <!-- =================================================================
+         SCENE 1: MINT GINGHAM OPENING, VINYL PLAYER & UNFOLDING CARD
+         ================================================================= -->
+    <section id="scene-opening" class="scene scene-opening" aria-label="Birthday greeting and interactive card">
+      <!-- Spinning Vinyl Music Player (Top Right) -->
+      <div class="vinyl-player" id="vinyl-player">
+        <button
+          type="button"
+          class="vinyl-btn"
+          id="btn-vinyl"
+          aria-pressed="false"
+          aria-label="Play birthday melody"
+          title="Tap to play/pause birthday melody"
+        >
+          <span class="vinyl-disc" aria-hidden="true">
+            <span class="vinyl-grooves"></span>
+            <span class="vinyl-sheen"></span>
+            <span class="vinyl-label">
+              <img src="assets/parth-besties-selfie.jpg" alt="" data-photo-slot="vinyl" />
+              <span class="vinyl-spindle"></span>
+            </span>
+          </span>
+          <span class="vinyl-arm" aria-hidden="true"></span>
+        </button>
+        <span class="vinyl-caption" id="vinyl-caption">Tap record — mast music ♪</span>
+      </div>
+
+      <div class="opening-layout">
+        <!-- Giant Calligraphy Title + Butterfly Perch Stage -->
+        <div class="opening-title-wrap">
+          <h1 class="opening-title" id="hero-title">
+            <span class="title-line title-line-1" data-text="heroLine1">Happy Birthday</span>
+            <span class="title-line title-line-2" data-text="heroLine2">Parth</span>
+          </h1>
+          <div class="butterfly-layer" id="butterflies-opening" aria-hidden="true"></div>
+        </div>
+
+        <!-- Rainbow + Cloud Sticker & Interactive 3D Unfolding Greeting Card -->
+        <div class="card-stage">
+          <!-- Pastel Rainbow Sticker -->
+          <svg class="rainbow-sticker" viewBox="0 0 180 110" aria-hidden="true">
+            <defs>
+              <filter id="sticker-shadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#5d7f86" flood-opacity="0.18" />
+              </filter>
+            </defs>
+            <g filter="url(#sticker-shadow)">
+              <path d="M22,86 A68,68 0 0,1 158,86" fill="none" stroke="#ff7a8a" stroke-width="11" stroke-linecap="round" />
+              <path d="M33,86 A57,57 0 0,1 147,86" fill="none" stroke="#ffb067" stroke-width="10" stroke-linecap="round" />
+              <path d="M44,86 A46,46 0 0,1 136,86" fill="none" stroke="#ffe170" stroke-width="10" stroke-linecap="round" />
+              <path d="M55,86 A35,35 0 0,1 125,86" fill="none" stroke="#7cd992" stroke-width="9" stroke-linecap="round" />
+              <path d="M66,86 A24,24 0 0,1 114,86" fill="none" stroke="#7cc6f8" stroke-width="9" stroke-linecap="round" />
+              <path d="M77,86 A13,13 0 0,1 103,86" fill="none" stroke="#c397f5" stroke-width="8" stroke-linecap="round" />
+              <!-- Fluffy pastel teal clouds -->
+              <g fill="#c9ece6">
+                <circle cx="24" cy="86" r="14" />
+                <circle cx="38" cy="81" r="16" />
+                <circle cx="52" cy="87" r="12" />
+                <rect x="20" y="84" width="36" height="16" rx="8" />
+              </g>
+              <g fill="#c9ece6">
+                <circle cx="128" cy="87" r="12" />
+                <circle cx="143" cy="80" r="16" />
+                <circle cx="156" cy="86" r="14" />
+                <rect x="124" y="84" width="36" height="16" rx="8" />
+              </g>
+            </g>
+          </svg>
+
+          <!-- Interactive 3D Folded Greeting Card -->
+          <div class="greeting-book" id="greeting-book" data-open="false">
+            <button
+              type="button"
+              class="card-click-layer"
+              id="btn-open-card"
+              aria-expanded="false"
+              aria-label="Open birthday greeting card"
+            ></button>
+
+            <!-- Inside Right Page (stationary base) -->
+            <div class="card-inside-right">
+              <div class="confetti-hearts" aria-hidden="true">
+                <span>✦</span><span>✧</span><span>✿</span><span>✦</span>
+                <span>✧</span><span>✦</span><span>✿</span><span>✧</span>
+              </div>
+              <div class="card-letter-content">
+                <p class="card-letter-salutation" data-text="cardSalutation">Happy Birthday, Parth bhava! 🎉</p>
+                <p class="card-letter-body" data-text="cardBody">
+                  Wishing you a year full of ekdam zakaas wins, full dhamal laughs, kadhak coffee, and zero tension! Thanks for always being that one bindaas dost who makes boring days feel lay bhari. Stay crazy, stay khush, never change!
+                </p>
+                <p class="card-letter-sign" data-text="cardSign">Tuzhi best friend ✨</p>
+              </div>
+              <span class="card-close-hint">Tap kar, band hoil</span>
+            </div>
+
+            <!-- Front/Inside-Left hinged flap -->
+            <div class="card-flap">
+              <!-- Outside Cover (visible when closed) -->
+              <div class="card-face card-cover">
+                <div class="confetti-hearts" aria-hidden="true">
+                  <span>✦</span><span>✧</span><span>✿</span><span>✦</span>
+                  <span>✧</span><span>✦</span>
+                </div>
+                <div class="cover-photo-frame">
+                  <img src="assets/parth-bus-bows.jpg" alt="Parth and best friend bus selfie" data-photo-slot="cardCover" />
+                </div>
+                <div class="cover-caption">
+                  <span class="cover-heart" aria-hidden="true">✦</span>
+                  <div>
+                    <strong data-text="cardCoverTitle">Happy Birthday, Bhava</strong>
+                    <small>Tap kar, card ughad!</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Inside Left Page (visible when open) -->
+              <div class="card-face card-inside-left">
+                <div class="confetti-hearts" aria-hidden="true">
+                  <span>✦</span><span>✧</span><span>✿</span><span>✦</span>
+                  <span>✧</span><span>✦</span>
+                </div>
+                <div class="polaroid-sunset">
+                  <img src="assets/parth-pink-kurta.jpg" alt="Parth laughing in pink kurta" data-photo-slot="cardSunset" style="object-position: center 12%;" />
+                  <svg class="doodle-heart-red" viewBox="0 0 60 56" aria-hidden="true">
+                    <path d="M30 8 L35 22 L50 24 L39 34 L42 49 L30 41 L18 49 L21 34 L10 24 L25 22 Z" fill="none" stroke="#c88636" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="card-cta-hint" id="card-cta-hint">
+            <span>Card var tap kar bhava</span>
+            <span aria-hidden="true">↗</span>
+          </p>
+        </div>
+      </div>
+
+      <a href="#scene-meadow" class="scroll-cue" aria-label="Scroll to birthday note">
+        <span>Scroll kar bhava</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- =================================================================
+         SCENE 2: WATERCOLOR MEADOW, FILIGREE LACE, POEM & FILM STRIP
+         ================================================================= -->
+    <section id="scene-meadow" class="scene scene-meadow" aria-label="Birthday note and 35mm film strip memories">
+      <div class="meadow-bg" aria-hidden="true"></div>
+      <div class="meadow-veil" aria-hidden="true"></div>
+
+      <!-- Delicate Victorian Filigree Lace Corner Frames -->
+      <svg class="filigree filigree-tl" viewBox="0 0 220 220" aria-hidden="true">
+        <g fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18,200 L18,48 Q18,18 48,18 L200,18" />
+          <path d="M30,175 L30,54 Q30,30 54,30 L175,30" stroke-width="1.2" opacity="0.7" />
+          <path d="M18,48 C50,48 56,82 34,92 C16,100 18,125 36,120" />
+          <path d="M48,18 C48,50 82,56 92,34 C100,16 125,18 120,36" />
+          <path d="M46,46 C76,46 86,66 66,86 C46,106 46,76 46,46 Z" fill="rgba(255,255,255,0.14)" />
+          <circle cx="38" cy="38" r="5" fill="rgba(255,255,255,0.75)" />
+          <circle cx="76" cy="54" r="3" fill="rgba(255,255,255,0.7)" />
+          <circle cx="54" cy="76" r="3" fill="rgba(255,255,255,0.7)" />
+          <path d="M90,22 Q115,44 140,22 Q165,44 190,22" stroke-width="1.3" opacity="0.68" />
+          <path d="M22,90 Q44,115 22,140 Q44,165 22,190" stroke-width="1.3" opacity="0.68" />
+        </g>
+      </svg>
+      <svg class="filigree filigree-tr" viewBox="0 0 220 220" aria-hidden="true">
+        <g fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18,200 L18,48 Q18,18 48,18 L200,18" />
+          <path d="M30,175 L30,54 Q30,30 54,30 L175,30" stroke-width="1.2" opacity="0.7" />
+          <path d="M46,46 C76,46 86,66 66,86 C46,106 46,76 46,46 Z" fill="rgba(255,255,255,0.14)" />
+          <circle cx="38" cy="38" r="5" fill="rgba(255,255,255,0.75)" />
+          <path d="M90,22 Q115,44 140,22 Q165,44 190,22" stroke-width="1.3" opacity="0.68" />
+          <path d="M22,90 Q44,115 22,140 Q44,165 22,190" stroke-width="1.3" opacity="0.68" />
+        </g>
+      </svg>
+      <svg class="filigree filigree-bl" viewBox="0 0 220 220" aria-hidden="true">
+        <g fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18,200 L18,48 Q18,18 48,18 L200,18" />
+          <path d="M30,175 L30,54 Q30,30 54,30 L175,30" stroke-width="1.2" opacity="0.7" />
+          <path d="M46,46 C76,46 86,66 66,86 C46,106 46,76 46,46 Z" fill="rgba(255,255,255,0.14)" />
+          <circle cx="38" cy="38" r="5" fill="rgba(255,255,255,0.75)" />
+        </g>
+      </svg>
+
+      <div class="meadow-layout">
+        <!-- Left: Photorealistic Crumpled Paper Ball -> Unfolded Wrinkled Parchment Letter -->
+        <article class="parchment-letter" id="parchment-letter" data-crumpled="true" aria-label="Birthday poem letter">
+          <div class="parchment-stage" id="parchment-stage" role="button" tabindex="0" aria-expanded="false" aria-label="Unfold or crumple the birthday letter">
+            <!-- Stage A: Real Photographed Crumpled Paper Ball -->
+            <img
+              src="assets/paper-crumpled.png"
+              alt=""
+              class="paper-ball-img"
+              loading="lazy" decoding="async"
+              aria-hidden="true"
+            />
+
+            <!-- Stage B: Real Photographed Unfolded Wrinkled Vintage Parchment Sheet -->
+            <div class="parchment-paper" id="parchment-paper">
+              <div class="poem-lines" data-text="poem">
+                <p>Through every laugh and crazy plan,<br />Through every random late-night gappa,<br />You bring that ekdam mast vibe,<br />And make the chaos feel full dhamal.</p>
+                <p>So here’s to dreams — bindaas chase them,<br />To roads ahead and skies so bright,<br />No matter where life takes you, bhava,<br />Aapla support is always 100% tight!</p>
+              </div>
+              <p class="poem-sign">Happy Birthday, mitra,<br />Lay bhari cheers always.</p>
+            </div>
+
+            <!-- Decorative floating blue butterfly accent -->
+            <div class="floating-blue-bfly" aria-hidden="true"></div>
+          </div>
+
+          <button type="button" class="crumple-btn" id="btn-crumple">
+            <span id="crumple-label">Paper ughad 💌</span>
+          </button>
+        </article>
+
+        <!-- Right: Tilted Black 35mm Film Strip with Bouquet Stickers -->
+        <div class="film-column">
+          <div class="mini-note-sticker reveal-on-scroll" aria-hidden="true">
+            <span class="mini-note-text">Ek number<br />best friend aahes<br />tu bhava!</span>
+            <img src="assets/tulip-bouquet.png" alt="" class="mini-bouquet" loading="lazy" decoding="async" />
+          </div>
+
+          <div class="film-strip-wrap">
+            <div class="film-strip" id="film-strip">
+              <div class="film-sprockets left" aria-hidden="true"></div>
+              <div class="film-frames">
+                <figure class="film-frame">
+                  <img src="assets/parth-besties-selfie.jpg" alt="Traditional day besties selfie" data-photo-slot="film1" style="object-position: center 22%;" />
+                </figure>
+                <figure class="film-frame">
+                  <img src="assets/parth-bike-garland.jpg" alt="Parth with his new TVS bike" data-photo-slot="film2" style="object-position: center 24%;" />
+                </figure>
+                <figure class="film-frame">
+                  <img src="assets/parth-bus-bows.jpg" alt="Cute pink-bow bus trip selfie" data-photo-slot="film3" style="object-position: center 20%;" />
+                </figure>
+                <figure class="film-frame">
+                  <img src="assets/parth-bike-red-smile.jpg" alt="Parth smiling in red kurta with bike" data-photo-slot="film4" style="object-position: center 62%;" />
+                </figure>
+              </div>
+              <div class="film-sprockets right" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <img
+            src="assets/tulip-bouquet.png"
+            alt=""
+            class="meadow-bottom-tulips"
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SCENE 3: "HOW MY LIFE TURNED AFTER YOU." + LIVE BLOOMING FLOWERS
+         ================================================================= -->
+    <section id="scene-bloom" class="scene scene-bloom" aria-label="Good vibes and laughs with you">
+      <!-- Live Watercolor Flowers Growing & Blooming Canvas -->
+      <canvas id="bloom-canvas" class="bloom-canvas" aria-hidden="true"></canvas>
+
+      <div class="bloom-content">
+        <div class="bloom-heading reveal-on-scroll">
+          <h2 class="bloom-title">
+            <span class="bloom-sans">Ekdam lay bhari vibes</span>
+            <span class="bloom-script">with you.</span>
+          </h2>
+          <button type="button" class="replay-bloom-btn" id="btn-replay-bloom">
+            Parat phulav ✿
+          </button>
+        </div>
+
+        <div class="bloom-collage reveal-on-scroll">
+          <div class="cutout-couple">
+            <img src="assets/parth-besties-selfie.jpg" alt="Parth and best friend smiling together" data-photo-slot="bloomCouple" style="object-position: center 22%;" />
+          </div>
+
+          <div class="sticker-cluster">
+            <img src="assets/tulip-bouquet.png" alt="Pink tulip bouquet sticker" class="sticker-tulip" />
+            <img src="assets/cat-birthday.png" alt="Cute kitten wearing a birthday hat with balloons" class="sticker-cat" />
+            <svg class="sketch-hearts" viewBox="0 0 110 70" aria-hidden="true">
+              <path d="M36,56 C18,43 10,30 15,20 C19,12 29,12 36,22 C43,12 53,12 57,20 C62,30 54,43 36,56 Z" />
+              <path d="M36,52 C21,41 14,30 18,22 C22,16 30,16 36,25 C42,16 50,16 54,22 C58,30 51,41 36,52 Z" opacity="0.55" />
+              <path d="M78,46 C65,36 60,26 64,19 C67,13 74,13 78,20 C82,13 89,13 92,19 C96,26 91,36 78,46 Z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Torn Vintage Newspaper Typography Collage Corner -->
+      <div class="torn-newspaper" aria-hidden="true">
+        <div class="newspaper-text">
+          zakaas mast <em>bhari.</em> dhamal. <strong>kadhak</strong> happy days<br />
+          <strong>friends</strong> joy <em>Gappa</em> laughs ek number<br />
+          bindaas <strong>laugh</strong> good times <em>mast</em> true<br />
+          joy. <em>Cheers</em> vibes bhari <strong>dost</strong> fun<br />
+          memories <strong>smile</strong> full dhamal <em>nusta</em> joy<br />
+          zakaas happy vibe. <strong>Bhari</strong> good times
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SCENE 4: INTERACTIVE 3D PAGE-FLIP MEMORY SCRAPBOOK BOOK
+         ================================================================= -->
+    <section id="scene-book" class="scene scene-book" aria-label="Our memory scrapbook book">
+      <div class="book-header reveal-on-scroll">
+        <p class="book-kicker">Aaple ek number memories</p>
+        <h2 class="book-section-title">Our little dhamal book</h2>
+      </div>
+
+      <div class="book-scene">
+        <div class="memory-book" id="memory-book" role="region" aria-label="Interactive memory book">
+          <!-- Static Left Base Page (Spread 0 left) -->
+          <div class="book-half book-base-left">
+            <div class="page-inner page-dedication">
+              <p class="dedication-quote">“True dost are the ones who turn boring days into full-on lay bhari stories you’ll laugh at years later.”</p>
+              <div class="dedication-divider" aria-hidden="true">✦</div>
+              <p class="dedication-sub">Page palat bhava — aaple best moments ahet aat!</p>
+              <span class="page-date-stamp">FOR AAPLA BEST FRIEND</span>
+            </div>
+          </div>
+
+          <!-- Static Right Base Page (Final spread right) -->
+          <div class="book-half book-base-right">
+            <div class="page-inner page-outro">
+              <div class="outro-polaroid">
+                <img src="assets/parth-bike-red-smile.jpg" alt="Parth smiling next to his TVS bike" data-photo-slot="bookOutro" style="object-position: center 62%;" />
+              </div>
+              <h3 class="book-page-title">To many more…</h3>
+              <p class="book-page-copy">
+                Here’s to more spontaneous plans, free snacks, road trips, crazy laughs, and bindaas birthdays ahead. Full enjoy kar, Parth bhava! 🎉
+              </p>
+              <span class="page-num">6</span>
+            </div>
+          </div>
+
+          <!-- Flippable Leaf 1 (front = Spread 1 right "Bus trip dhamal", back = Spread 2 left "Nusta bike swag") -->
+          <div class="book-leaf" data-leaf="0" style="--z: 3;">
+            <div class="leaf-face leaf-front">
+              <div class="page-inner">
+                <div class="taped-photo">
+                  <span class="washi-tape" aria-hidden="true"></span>
+                  <img src="assets/parth-bus-bows.jpg" alt="Cute pink-bow bus trip selfie" data-photo-slot="bookDate" style="object-position: center 20%;" />
+                </div>
+                <h3 class="book-page-title" data-text="dateTitle">Bus trip dhamal</h3>
+                <p class="book-page-copy" data-text="dateCopy">
+                  Cute pink-bow filter, window seat, and non-stop gappa! Some days are just next-level zakaas — endless jokes and full dhamal memories we’ll laugh at for years. ✨
+                </p>
+                <svg class="page-hearts" viewBox="0 0 90 50" aria-hidden="true">
+                  <path d="M26,40 C12,30 7,20 11,13 C14,7 22,7 26,14 C30,7 38,7 41,13 C45,20 40,30 26,40 Z" />
+                  <path d="M64,34 C54,26 50,18 53,12 C56,8 61,8 64,13 C67,8 72,8 75,12 C78,18 74,26 64,34 Z" />
+                </svg>
+                <span class="page-num">2</span>
+              </div>
+            </div>
+            <div class="leaf-face leaf-back">
+              <div class="page-inner">
+                <div class="taped-photo">
+                  <span class="washi-tape tape-tilt" aria-hidden="true"></span>
+                  <img src="assets/parth-bike-garland.jpg" alt="Parth with his new black TVS bike" data-photo-slot="bookTrip" style="object-position: center 24%;" />
+                </div>
+                <h3 class="book-page-title" data-text="tripTitle">Nusta bike swag</h3>
+                <p class="book-page-copy" data-text="tripCopy">
+                  New black TVS bike, marigold garland, shades on — full hero entry! Wishing you thousands of safe, bindaas, lay bhari rides ahead. Next ride kadhi bhava?! ✨
+                </p>
+                <span class="page-date-stamp" data-text="tripDate">TVS RIDER BHAVA</span>
+                <span class="page-num left">3</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flippable Leaf 2 (front = Spread 2 right "Traditional day vibes", back = Spread 3 left "Always kadhak vibes") -->
+          <div class="book-leaf" data-leaf="1" style="--z: 2;">
+            <div class="leaf-face leaf-front">
+              <div class="page-inner">
+                <div class="taped-photo">
+                  <span class="washi-tape" aria-hidden="true"></span>
+                  <img src="assets/parth-besties-selfie.jpg" alt="Traditional day besties selfie" data-photo-slot="bookMovie" style="object-position: center 20%;" />
+                </div>
+                <h3 class="book-page-title" data-text="movieTitle">Traditional day</h3>
+                <p class="book-page-copy" data-text="movieCopy">
+                  Kurta, saree, shades, and nusta swag! Proof that whether it’s festival chaos or random coffee plans, aapli vibe always hits ek number. ✨
+                </p>
+                <svg class="page-hearts" viewBox="0 0 90 50" aria-hidden="true">
+                  <path d="M26,40 C12,30 7,20 11,13 C14,7 22,7 26,14 C30,7 38,7 41,13 C45,20 40,30 26,40 Z" />
+                  <path d="M64,34 C54,26 50,18 53,12 C56,8 61,8 64,13 C67,8 72,8 75,12 C78,18 74,26 64,34 Z" />
+                </svg>
+                <span class="page-num">4</span>
+              </div>
+            </div>
+            <div class="leaf-face leaf-back">
+              <div class="page-inner">
+                <div class="taped-photo">
+                  <span class="washi-tape tape-tilt" aria-hidden="true"></span>
+                  <img src="assets/parth-mural-swag.jpg" alt="Parth artistic portrait by mural" data-photo-slot="bookTalks" style="object-position: center 24%;" />
+                </div>
+                <h3 class="book-page-title">Always kadhak vibes</h3>
+                <p class="book-page-copy">
+                  Thanks for bearing all my random rants, laughing at my pakau jokes, and showing up like a true boss whenever it matters. Ekdam solid dost aahes tu! ✨
+                </p>
+                <span class="page-date-stamp">EK NUMBER DOST</span>
+                <span class="page-num left">5</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="book-spine" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="book-controls">
+        <button type="button" class="book-nav-btn" id="btn-book-prev" disabled>
+          ← Mage
+        </button>
+        <div class="book-dots" id="book-dots" aria-label="Book spreads">
+          <button type="button" class="book-dot is-active" data-spread="0" aria-label="Spread 1"></button>
+          <button type="button" class="book-dot" data-spread="1" aria-label="Spread 2"></button>
+          <button type="button" class="book-dot" data-spread="2" aria-label="Spread 3"></button>
+        </div>
+        <button type="button" class="book-nav-btn" id="btn-book-next">
+          Page palat →
+        </button>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         NEW SCENE 4B: PARTH'S SWAG REPORT CARD (4 3D FLIP POLAROIDS)
+         ================================================================= -->
+    <section id="scene-swag" class="scene scene-swag" aria-label="Parth's official swag report cards">
+      <div class="swag-header reveal-on-scroll">
+        <p class="swag-kicker">Card var tap kar bhava</p>
+        <h2 class="swag-title">Parth’s 4 Official Superpowers</h2>
+      </div>
+
+      <div class="swag-grid">
+        <button type="button" class="swag-card" aria-pressed="false">
+          <span class="swag-card-inner">
+            <span class="swag-face swag-front">
+              <img src="assets/parth-bike-red-cool.jpg" alt="Parth in red floral kurta with TVS bike" />
+              <span class="swag-label">01 · TVS Rider Swag</span>
+            </span>
+            <span class="swag-face swag-back">
+              <span class="swag-badge">SUPERPOWER #01</span>
+              <strong>Bike + Kurta = Hero Entry</strong>
+              <p>Black TVS, shades, floral kurta — sidha movie scene! Pan bhava, helmet ghalayla visru nakos! 😂</p>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="swag-card" aria-pressed="false">
+          <span class="swag-card-inner">
+            <span class="swag-face swag-front">
+              <img src="assets/parth-yellow-kurta.jpg" alt="Parth smiling in yellow kurta" />
+              <span class="swag-label">02 · Sunshine Kurta King</span>
+            </span>
+            <span class="swag-face swag-back">
+              <span class="swag-badge">SUPERPOWER #02</span>
+              <strong>Ek Number Traditional</strong>
+              <p>Yellow kurta ghatla ki full positive energy! Wedding ready, photo ready, always kadhak look. ✨</p>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="swag-card" aria-pressed="false">
+          <span class="swag-card-inner">
+            <span class="swag-face swag-front">
+              <img src="assets/parth-mural-swag.jpg" alt="Parth side profile by geometric mural" />
+              <span class="swag-label">03 · Model Pose Mode</span>
+            </span>
+            <span class="swag-face swag-back">
+              <span class="swag-badge">SUPERPOWER #03</span>
+              <strong>Zero Attitude, Full Swag</strong>
+              <p>Shadows, shades, side profile — bollywood vibes! Pan manane ekdam genuine &amp; chill dost. 🙌</p>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="swag-card" aria-pressed="false">
+          <span class="swag-card-inner">
+            <span class="swag-face swag-front">
+              <img src="assets/parth-pink-kurta.jpg" alt="Parth laughing with finger guns in pink kurta" />
+              <span class="swag-label">04 · Full Dhamal Boss</span>
+            </span>
+            <span class="swag-face swag-back">
+              <span class="swag-badge">SUPERPOWER #04</span>
+              <strong>Boredom = 100% Banned</strong>
+              <p>Jithe Parth aahe tithe pakau jokes + non-stop laughs guarantee! Never change, bhava! 🎉</p>
+            </span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         NEW SCENE 4C: INTERACTIVE BIRTHDAY CAKE & BLOW THE CANDLES
+         ================================================================= -->
+    <section id="scene-cake" class="scene scene-cake" aria-label="Make a wish and blow out the birthday candles">
+      <div class="confetti-layer" id="cake-confetti" aria-hidden="true"></div>
+
+      <div class="cake-header reveal-on-scroll">
+        <p class="cake-kicker">Ek wish mag bhava!</p>
+        <h2 class="cake-title">Blow out the candles &amp; make a wish</h2>
+      </div>
+
+      <div class="cake-wrap" id="cake-wrap" data-blown="false">
+        <button type="button" class="cake-btn" id="btn-blow-cake" aria-label="Blow out birthday candles">
+          <svg class="cake-svg" viewBox="0 0 280 250" aria-hidden="true">
+            <!-- Soft plate shadow -->
+            <ellipse cx="140" cy="224" rx="112" ry="16" fill="rgba(90, 62, 42, 0.14)" />
+            <ellipse cx="140" cy="216" rx="104" ry="14" fill="#fffaf3" stroke="#e4d6c4" stroke-width="2" />
+
+            <!-- Bottom cake tier -->
+            <rect x="52" y="148" width="176" height="66" rx="14" fill="#f7c6b8" />
+            <path d="M52,162 Q72,182 90,164 Q112,186 138,162 Q164,186 190,164 Q210,180 228,162 L228,156 Q228,144 214,144 L66,144 Q52,144 52,156 Z" fill="#fff7ee" />
+
+            <!-- Sprinkles bottom -->
+            <rect x="78" y="188" width="10" height="4" rx="2" fill="#ffd166" transform="rotate(-18 78 188)" />
+            <rect x="118" y="196" width="10" height="4" rx="2" fill="#7cd992" transform="rotate(24 118 196)" />
+            <rect x="164" y="184" width="10" height="4" rx="2" fill="#7cc6f8" transform="rotate(-22 164 184)" />
+            <rect x="196" y="196" width="10" height="4" rx="2" fill="#e57c4b" transform="rotate(15 196 196)" />
+
+            <!-- Top cake tier -->
+            <rect x="82" y="96" width="116" height="54" rx="12" fill="#ffe2b8" />
+            <path d="M82,108 Q98,128 118,110 Q140,130 162,110 Q180,126 198,108 L198,102 Q198,92 186,92 L94,92 Q82,92 82,102 Z" fill="#fffaf4" />
+            <!-- Cute berries -->
+            <circle cx="96" cy="96" r="7" fill="#df5b6a" />
+            <circle cx="184" cy="96" r="7" fill="#df5b6a" />
+            <circle cx="140" cy="95" r="7" fill="#f0b84c" />
+
+            <!-- 3 Candles -->
+            <g class="candle" transform="translate(108, 44)">
+              <rect x="0" y="12" width="10" height="38" rx="3" fill="#ff9fb2" />
+              <line x1="0" y1="22" x2="10" y2="28" stroke="#fff" stroke-width="2.5" opacity="0.7" />
+              <line x1="0" y1="34" x2="10" y2="40" stroke="#fff" stroke-width="2.5" opacity="0.7" />
+              <line x1="5" y1="6" x2="5" y2="12" stroke="#423226" stroke-width="2" />
+              <g class="flame">
+                <ellipse cx="5" cy="0" rx="6" ry="11" fill="#ffae34" opacity="0.95" />
+                <ellipse cx="5" cy="2" rx="3" ry="6" fill="#fff8c4" />
+              </g>
+              <g class="smoke">
+                <path d="M5,4 Q-2,-8 6,-18 Q13,-28 4,-38" fill="none" stroke="rgba(130,122,116,0.55)" stroke-width="3" stroke-linecap="round" />
+              </g>
+            </g>
+
+            <g class="candle" transform="translate(135, 36)">
+              <rect x="0" y="12" width="10" height="46" rx="3" fill="#8ccbf0" />
+              <line x1="0" y1="24" x2="10" y2="30" stroke="#fff" stroke-width="2.5" opacity="0.7" />
+              <line x1="0" y1="38" x2="10" y2="44" stroke="#fff" stroke-width="2.5" opacity="0.7" />
+              <line x1="5" y1="6" x2="5" y2="12" stroke="#423226" stroke-width="2" />
+              <g class="flame">
+                <ellipse cx="5" cy="0" rx="6" ry="11" fill="#ffae34" opacity="0.95" />
+                <ellipse cx="5" cy="2" rx="3" ry="6" fill="#fff8c4" />
+              </g>
+              <g class="smoke">
+                <path d="M5,4 Q12,-10 4,-20 Q-3,-30 6,-42" fill="none" stroke="rgba(130,122,116,0.55)" stroke-width="3" stroke-linecap="round" />
+              </g>
+            </g>
+
+            <g class="candle" transform="translate(162, 44)">
+              <rect x="0" y="12" width="10" height="38" rx="3" fill="#ffd27d" />
+              <line x1="0" y1="22" x2="10" y2="28" stroke="#fff" stroke-width="2.5" opacity="0.7" />
+              <line x1="0" y1="34" x2="10" y2="40" stroke="#fff" stroke-width="2.5" opacity="0.7" />
+              <line x1="5" y1="6" x2="5" y2="12" stroke="#423226" stroke-width="2" />
+              <g class="flame">
+                <ellipse cx="5" cy="0" rx="6" ry="11" fill="#ffae34" opacity="0.95" />
+                <ellipse cx="5" cy="2" rx="3" ry="6" fill="#fff8c4" />
+              </g>
+              <g class="smoke">
+                <path d="M5,4 Q-3,-9 5,-19 Q12,-29 3,-39" fill="none" stroke="rgba(130,122,116,0.55)" stroke-width="3" stroke-linecap="round" />
+              </g>
+            </g>
+          </svg>
+        </button>
+
+        <p class="cake-wish-msg" id="cake-wish-msg" aria-live="polite">
+          Wish magli na bhava? 🎉 Aata TREAT &amp; PARTY kadhi denar?!
+        </p>
+
+        <button type="button" class="cake-action-btn" id="btn-cake-action">
+          Phuk maar bhava 💨
+        </button>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SCENE 5A: DARK EDITORIAL HERO (BEST FRIEND FEATURE)
+         ================================================================= -->
+    <section id="scene-editorial" class="scene scene-editorial" aria-label="Best friend birthday editorial feature">
+      <div class="editorial-frame">
+        <img
+          src="assets/parth-bus-bows.jpg"
+          alt="Parth and best friend smiling together on bus trip"
+          class="editorial-photo"
+          data-photo-slot="editorialHero"
+          style="object-position: center 22%;"
+        />
+        <div class="editorial-vignette" aria-hidden="true"></div>
+
+        <!-- Split Blush-Pink Editorial Marquee Display Text -->
+        <div class="editorial-marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>EK NUMBER BEST FRIEND — FULL DHAMAL &nbsp;✦&nbsp; EK NUMBER BEST FRIEND — FULL DHAMAL &nbsp;✦&nbsp;</span>
+            <span>EK NUMBER BEST FRIEND — FULL DHAMAL &nbsp;✦&nbsp; EK NUMBER BEST FRIEND — FULL DHAMAL &nbsp;✦&nbsp;</span>
+          </div>
+        </div>
+
+        <div class="editorial-bottom-fade" aria-hidden="true">
+          <p class="editorial-script-peek">Happy Wala Birthday Bhava</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SCENE 5B: PITCH-BLACK CALLIGRAPHY + BUTTERFLIES + GARDEN BORDER
+         ================================================================= -->
+    <section id="scene-babe" class="scene scene-babe" aria-label="Happy Birthday Parth floral finale">
+      <div class="babe-fireflies" id="babe-fireflies" aria-hidden="true"></div>
+
+      <div class="babe-title-wrap reveal-on-scroll">
+        <h2 class="babe-title" data-text="babeTitle">Happy Birthday Parth</h2>
+        <div class="butterfly-layer" id="butterflies-dark" aria-hidden="true"></div>
+      </div>
+
+      <div class="babe-garden-wrap" aria-hidden="true">
+        <img
+          src="assets/flowers-dark-border.jpg"
+          alt=""
+          class="babe-garden-img"
+          loading="lazy" decoding="async"
+        />
+      </div>
+
+      <a href="#fireworks-section" class="scroll-cue scroll-cue-light" aria-label="Scroll to fireworks finale">
+        <span>Ek last surprise — fatake ahet pudhe ✨</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- =================================================================
+         SCENE 6: PURE KAMURO GOLDEN FIREWORKS FINALE
+         ================================================================= -->
+    <section id="fireworks-section" class="scene scene-fireworks" aria-label="Grand finale golden Kamuro fireworks festival">
+      <div class="stage fireworks-stage">
+        <canvas
+          id="sky-canvas"
+          aria-label="Golden Kamuro weeping-willow fireworks festival over Tokyo Bay and Sumida River. Click anywhere or press Space to launch."
+        ></canvas>
+
+        <div class="fw-wish-banner" id="fw-wish-banner">
+          <p class="fw-wish-sub">Sky var kuthehi tap kar — golden fatake phuttil ✨</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         PERSONALIZE / SWAP PHOTOS DIALOG
+         ================================================================= -->
+    <dialog id="customize-dialog" class="customize-dialog" aria-labelledby="customize-title">
+      <div class="dialog-inner">
+        <div class="dialog-head">
+          <h2 id="customize-title">Personalize Her Birthday Page</h2>
+          <button type="button" class="dialog-close" id="btn-close-dialog" aria-label="Close">×</button>
+        </div>
+        <p class="dialog-note">
+          Pick your own photos to preview them instantly on the page, or edit the birthday text. To keep custom photos permanently when sharing, replace the matching files inside <code>assets/</code>.
+        </p>
+
+        <div class="dialog-section">
+          <h3>Text & Message</h3>
+          <label class="field">
+            <span>Main Greeting Line 2</span>
+            <input type="text" data-input="heroLine2" value="Parth" />
+          </label>
+          <label class="field">
+            <span>Card Note</span>
+            <textarea rows="3" data-input="cardBody">Wishing you a year full of ekdam zakaas wins, full dhamal laughs, kadhak coffee, and zero tension! Thanks for always being that one bindaas dost who makes boring days feel lay bhari. Stay crazy, stay khush, never change!</textarea>
+          </label>
+          <label class="field">
+            <span>Finale Calligraphy</span>
+            <input type="text" data-input="babeTitle" value="Happy Birthday Parth" />
+          </label>
+          <label class="field">
+            <span>Trip Date Stamp</span>
+            <input type="text" data-input="tripDate" value="SEPTEMBER 2026" />
+          </label>
+        </div>
+
+        <div class="dialog-section">
+          <h3>Swap Photos</h3>
+          <div class="photo-grid">
+            <label class="photo-upload"><span>Card Cover</span><input type="file" accept="image/*" data-upload="cardCover,editorialHero" /></label>
+            <label class="photo-upload"><span>Card Sunset</span><input type="file" accept="image/*" data-upload="cardSunset,bookOutro" /></label>
+            <label class="photo-upload"><span>Friend Cutout</span><input type="file" accept="image/*" data-upload="bloomCouple,vinyl,film1,bookTalks" /></label>
+            <label class="photo-upload"><span>First Hangout</span><input type="file" accept="image/*" data-upload="bookDate,film3" /></label>
+            <label class="photo-upload"><span>First Trip</span><input type="file" accept="image/*" data-upload="bookTrip,film2" /></label>
+            <label class="photo-upload"><span>First Movie</span><input type="file" accept="image/*" data-upload="bookMovie,film4" /></label>
+          </div>
+        </div>
+
+        <div class="dialog-actions">
+          <button type="button" class="dialog-btn-ghost" id="btn-reset-custom">Reset defaults</button>
+          <button type="button" class="dialog-btn-primary" id="btn-done-custom">Done</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="birthday.js?v=7"></script>
+    <script src="fireworks.js?v=21"></script>
+  </body>
+</html>
