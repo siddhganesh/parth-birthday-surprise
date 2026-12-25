@@ -2398,6 +2398,16 @@ body.motion-paused .vinyl-disc {
     display: none;
   }
 
+  .site-utils {
+    top: 0.7rem;
+    left: 0.7rem;
+    bottom: auto;
+  }
+
+  .card-close-hint {
+    display: none;
+  }
+
   /* Smooth 60fps mobile GPU optimization: lighter blurs & softer shadows */
   .util-pill,
   .scroll-cue,

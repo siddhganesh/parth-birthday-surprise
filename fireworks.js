@@ -115,9 +115,9 @@
     off.height = Math.max(240, Math.round(hy));
     const octx = off.getContext('2d');
 
-    const line1Size = Math.round(clamp(w * 0.056, 26, 60));
-    const line2Size = Math.round(clamp(w * 0.098, 44, 108));
-    const centerY = clamp(hy * 0.34, line1Size * 1.6, hy * 0.44);
+    const line1Size = Math.round(clamp(w * (w < 640 ? 0.068 : 0.056), 24, 60));
+    const line2Size = Math.round(clamp(w * (w < 640 ? 0.118 : 0.098), 42, 108));
+    const centerY = clamp(hy * (w < 640 ? 0.42 : 0.34), line1Size * 1.8, hy * 0.48);
 
     octx.clearRect(0, 0, off.width, off.height);
     octx.fillStyle = '#ffffff';
@@ -126,14 +126,14 @@
     octx.textAlign = 'center';
     octx.textBaseline = 'middle';
     octx.font = `700 ${line1Size}px "Cormorant Garamond", Georgia, serif`;
-    octx.lineWidth = Math.max(3.5, line1Size * 0.085);
+    octx.lineWidth = w < 640 ? Math.max(1.8, line1Size * 0.055) : Math.max(3.5, line1Size * 0.085);
     octx.strokeText('HAPPY BIRTHDAY', off.width / 2, centerY - line2Size * 0.56);
     octx.fillText('HAPPY BIRTHDAY', off.width / 2, centerY - line2Size * 0.56);
 
     octx.font = `700 ${line2Size}px "Cormorant Garamond", Georgia, serif`;
-    octx.lineWidth = Math.max(3.5, line2Size * 0.06);
-    octx.strokeText('PARTH', off.width / 2, centerY + line1Size * 0.62);
-    octx.fillText('PARTH', off.width / 2, centerY + line1Size * 0.62);
+    octx.lineWidth = w < 640 ? Math.max(2.2, line2Size * 0.048) : Math.max(3.5, line2Size * 0.06);
+    octx.strokeText('PARTH', off.width / 2, centerY + line1Size * 0.64);
+    octx.fillText('PARTH', off.width / 2, centerY + line1Size * 0.64);
 
     const img = octx.getImageData(0, 0, off.width, off.height).data;
     const step = w < 640 ? 4 : 4;
@@ -175,7 +175,7 @@
         phase: rand(0, Math.PI * 2),
         speed: rand(2.8, 6.2),
         ci: Math.random() > 0.3 ? 1 : Math.random() > 0.4 ? 0 : 2,
-        size: rand(7.5, 11.8),
+        size: w < 640 ? rand(5.2, 8.0) : rand(7.5, 11.8),
         sparkleSeed: Math.random(),
       });
     }
